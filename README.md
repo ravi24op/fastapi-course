@@ -1,12 +1,12 @@
 # 🚀 FastAPI for Machine Learning: End-to-End Course
 
-Welcome to the official repository for the **FastAPI for Machine Learning** course! This comprehensive 20–22 hour course walks you through building powerful, production-ready APIs using **FastAPI**, with a special focus on deploying **Machine Learning** models. You’ll learn from API basics to deployment using modern DevOps practices.
+This study repository collects course notes and examples on building APIs with **FastAPI**, with a focus on serving machine-learning models. The material covers API basics, testing, and deployment.
 
 ---
 
 ## 📚 Course Overview
 
-This course is designed to help **data scientists**, **backend developers**, and **AI engineers** build real-world ML-powered APIs using **FastAPI** and deploy them efficiently. We go beyond the basics by incorporating **Redis**, **Docker**, **JWT**, **Prometheus**, **Grafana**, and **Render**.
+This course is designed to help **data scientists**, **backend developers**, and **AI engineers** build real-world ML-powered APIs using **FastAPI** and deploy them efficiently. The lessons also cover **Redis**, **Docker**, **JWT**, **Prometheus**, **Grafana**, and **Render**.
 
 ---
 
@@ -52,7 +52,7 @@ This course is designed to help **data scientists**, **backend developers**, and
 - Modular project structure and Docker deployment
 - Deployed on [Render](https://render.com)
 
-👉 Find the project code in [this repository](https://github.com/MisbahullahSheriff/fastapi-project)
+The [upstream capstone project](https://github.com/MisbahullahSheriff/fastapi-project) is maintained separately.
 
 ---
 
@@ -67,6 +67,6 @@ This course is designed to help **data scientists**, **backend developers**, and
 ### 2. Clone the Repo
 
 ```bash
-git clone https://github.com/your-username/fastapi-course.git
+git clone https://github.com/ravi24op/fastapi-course.git
 cd fastapi-course
 ```
